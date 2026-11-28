@@ -16,14 +16,14 @@ Métodos de pago: transferencia bancaria o tarjeta de crédito.
 
 La penalización se calcula sobre el precio total, según los días que falten para la salida cuando el cliente nos avisa.
 
-| Antelación | Penalización |
-|---|---|
-| Más de 45 días | Ninguna, solo los gastos de proveedores no reembolsables |
-| Entre 45 y 31 días | 15% |
-| Entre 30 y 20 días | 25% |
-| Entre 19 y 10 días | 50% |
-| Entre 9 y 3 días | 75% |
-| Menos de 3 días o no presentarse | 100% |
+| Antelación                       | Penalización                                             |
+| -------------------------------- | -------------------------------------------------------- |
+| Más de 45 días                   | Ninguna, solo los gastos de proveedores no reembolsables |
+| Entre 45 y 31 días               | 15%                                                      |
+| Entre 30 y 20 días               | 25%                                                      |
+| Entre 19 y 10 días               | 50%                                                      |
+| Entre 9 y 3 días                 | 75%                                                      |
+| Menos de 3 días o no presentarse | 100%                                                     |
 
 **Circunstancias extraordinarias.** Si el cliente cancela por circunstancias inevitables y extraordinarias en el destino (un conflicto, un desastre natural), se le devuelve todo sin penalización. Lo exige la ley.
 
