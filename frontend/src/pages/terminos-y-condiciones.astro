@@ -101,7 +101,7 @@ const schema = getCombinedSchema(pageSchema);
       </li>
       <li>
         <strong>Confirmación:</strong> La contratación se formaliza mediante la aceptación
-        del presupuesto y el abono de las señas acordadas.
+        del presupuesto y el abono de una seña del 40% del precio total.
       </li>
       <li>
         <strong>Gestión y coordinación:</strong> Nos encargamos de reservar y coordinar
@@ -113,9 +113,10 @@ const schema = getCombinedSchema(pageSchema);
       </li>
     </ul>
     <p class="mb-4 text-gray-700">
-      <strong>Importante:</strong> Los precios finales de servicios turísticos pueden
-      variar hasta la confirmación definitiva debido a cambios en tarifas de proveedores,
-      disponibilidad y tipos de cambio cuando aplique.
+      <strong>Importante:</strong> Mientras el presupuesto no esté aceptado, los
+      precios pueden variar por cambios en tarifas de proveedores, disponibilidad
+      o tipos de cambio. Una vez aceptado, el precio queda cerrado y no cambia,
+      salvo que tú solicites modificaciones en el viaje.
     </p>
 
     <h2 class="mt-8 mb-4 text-2xl font-semibold text-gray-900">
@@ -169,17 +170,36 @@ const schema = getCombinedSchema(pageSchema);
     </h2>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <strong>Cancelaciones por el cliente:</strong> Se aplicarán las condiciones
-        de cancelación específicas de cada proveedor turístico más nuestros gastos
-        de gestión.
+        <strong>Cancelaciones por el cliente:</strong> Puedes cancelar el viaje
+        en cualquier momento. La penalización se calcula sobre el precio total
+        del viaje según la antelación con la que nos avises respecto a la fecha
+        de salida:
+        <ul class="mt-2 list-[circle] pl-6">
+          <li>
+            Más de 45 días: sin penalización. Solo se descuentan los gastos ya
+            abonados a proveedores que no admitan reembolso.
+          </li>
+          <li>Entre 45 y 31 días: 15%.</li>
+          <li>Entre 30 y 20 días: 25%.</li>
+          <li>Entre 19 y 10 días: 50%.</li>
+          <li>Entre 9 y 3 días: 75%.</li>
+          <li>Menos de 3 días o no presentarse a la salida: 100%.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Circunstancias extraordinarias:</strong> Si cancelas por
+        circunstancias inevitables y extraordinarias en el destino o en sus
+        inmediaciones que afecten de forma significativa al viaje, te devolvemos
+        el importe íntegro sin penalización.
       </li>
       <li>
         <strong>Modificaciones:</strong> Los cambios en fechas, destinos o servicios
         están sujetos a disponibilidad y pueden generar costes adicionales.
       </li>
       <li>
-        <strong>Reembolsos:</strong> Se procesarán según las condiciones de cada
-        proveedor, descontando gastos no recuperables y nuestros gastos de gestión.
+        <strong>Reembolsos:</strong> Devolvemos las cantidades que correspondan,
+        una vez descontada la penalización aplicable, en un plazo máximo de 14
+        días naturales desde la cancelación.
       </li>
       <li>
         <strong>Seguros de cancelación:</strong> Recomendamos encarecidamente la
@@ -207,22 +227,26 @@ const schema = getCombinedSchema(pageSchema);
     </h2>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        Los precios se confirman en el momento de la aceptación del presupuesto
-        e incluyen los servicios turísticos que reservamos en tu nombre, las
-        tasas e impuestos aplicables y nuestros gastos de gestión y
-        planificación.
+        El precio total se fija en el presupuesto e incluye los servicios
+        turísticos que reservamos en tu nombre, las tasas e impuestos aplicables
+        y nuestros gastos de gestión y planificación.
       </li>
       <li>
-        Se requiere una seña del 30-50% para iniciar gestiones, con el saldo
-        pendiente antes del inicio del viaje.
+        Una vez aceptado el presupuesto, el precio queda cerrado y no cambia por
+        variaciones en tarifas de proveedores ni en tipos de cambio.
+      </li>
+      <li>
+        Al aceptar el presupuesto se abona una seña del 40% del precio total,
+        con la que empezamos a reservar.
+      </li>
+      <li>
+        El 60% restante se abona como máximo 30 días antes de la fecha de salida.
+        Si el viaje se contrata con menos de 30 días de antelación, se abona el
+        100% al aceptar el presupuesto.
       </li>
       <li>
         Los pagos se pueden realizar por transferencia bancaria, tarjeta de
         crédito o métodos acordados específicamente.
-      </li>
-      <li>
-        Cambios en tipos de cambio pueden afectar el precio final cuando se
-        trate de servicios en moneda extranjera.
       </li>
     </ul>
 
