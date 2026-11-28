@@ -16,7 +16,17 @@ export const HOME_FAQS: FAQItem[] = [
   {
     question: '¿Cómo funciona el proceso de planificación?',
     answer:
-      'Es muy sencillo. Primero, nos cuentas tu idea de viaje a través de un breve formulario. Con esa información, diseñamos una propuesta inicial y, una vez confirmada, reservamos todos los servicios y creamos tu itinerario personalizado. Cuando está listo, te lo entregamos en una app de viaje con mapas digitales, rutas, recomendaciones y toda la información organizada día por día. Si lo necesitas, también hacemos los ajustes o revisiones incluidos en tu paquete hasta dejar el viaje perfecto.',
+      'Es muy sencillo. Primero, nos cuentas tu idea de viaje a través de un breve formulario. Con esa información, diseñamos una propuesta inicial y, una vez la aceptas y abonas la seña, reservamos todos los servicios y creamos tu itinerario personalizado. Cuando está listo, te lo entregamos en una app de viaje con mapas digitales, rutas, recomendaciones y toda la información organizada día por día. Si lo necesitas, también hacemos los ajustes o revisiones incluidos en tu paquete hasta dejar el viaje perfecto.',
+  },
+  {
+    question: '¿Cómo se paga el viaje?',
+    answer:
+      'Te enviamos un presupuesto con el precio total del viaje, sin sorpresas. Cuando lo aceptas, abonas una seña del 40% y empezamos a reservar. El 60% restante se paga como máximo 30 días antes de la salida; si contratas con menos de 30 días de antelación, se abona todo al aceptar. Una vez aceptado el presupuesto, el precio queda cerrado y no cambia aunque suban las tarifas. Puedes pagar por transferencia bancaria o con tarjeta.',
+  },
+  {
+    question: '¿Qué pasa si tengo que cancelar el viaje?',
+    answer:
+      'Puedes cancelar cuando lo necesites. Si nos avisas con más de 45 días de antelación no hay penalización, solo se descuentan los gastos de proveedores que no admitan reembolso. Después, la penalización sobre el precio total es del 15% entre 45 y 31 días antes de la salida, del 25% entre 30 y 20 días, del 50% entre 19 y 10 días, del 75% entre 9 y 3 días y del 100% con menos de 3 días. Si cancelas por circunstancias extraordinarias en el destino, te devolvemos todo. Te recomendamos contratar un seguro de viaje con cobertura de cancelación.',
   },
   {
     question: '¿Trabajáis con cualquier destino?',
