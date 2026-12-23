@@ -20,7 +20,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.3",
     "github-slugger": "^2.0.0",
-    "preact": "^10.29.8",
+    "preact": "^11.3.0",
     "remark-github-blockquote-alert": "^2.1.1",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5"
