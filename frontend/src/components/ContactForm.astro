@@ -58,40 +58,36 @@ const { company } = SITE_CONFIG;
     Los campos marcados con * son obligatorios.
   </p>
   <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
-    {
-      INPUTS.map(input => (
-        <div class="text-gray-900">
-          <label
-            for={input.id}
-            class="mb-2 block text-xl font-bold text-primary"
-          >
-            {input.question}
-          </label>
+    {INPUTS.map(input => (
+      <div class="text-gray-900">
+        <label for={input.id} class="mb-2 block text-xl font-bold text-primary">
+          {input.question}
+        </label>
 
-          <input
-            type={input.type}
-            id={input.id}
-            name={input.id}
-            placeholder={input.placeholder}
-            required={input.required}
-            autocomplete={input.autocomplete}
-            class="w-full border-b border-gray-300 pt-4 pb-2 placeholder:font-semibold focus:border-primary focus:shadow-[0_1px_0_0_var(--color-primary)] focus:outline-none"
-            pattern={input.pattern ? input.pattern : undefined}
-            title={input.title}
-          />
-        </div>
-      ))
-    }
+        <input
+          type={input.type}
+          id={input.id}
+          name={input.id}
+          placeholder={input.placeholder}
+          required={input.required}
+          autocomplete={input.autocomplete}
+          class="w-full border-b border-gray-300 pt-4 pb-2 placeholder:font-semibold focus:border-primary focus:shadow-[0_1px_0_0_var(--color-primary)] focus:outline-none"
+          pattern={input.pattern ? input.pattern : undefined}
+          title={input.title}
+        />
+      </div>
+    ))}
     <div class="col-span-full text-gray-900">
-      <label for="message" class="mb-2 block text-xl font-bold text-primary"
-        >Tu mensaje*</label
-      >
+      <label for="message" class="mb-2 block text-xl font-bold text-primary">
+        Tu mensaje*
+      </label>
       <textarea
         id="message"
         name="message"
         placeholder="Cuéntanos más sobre tu viaje ideal..."
         class="field-sizing-content min-h-32 w-full border-b border-gray-300 pt-4 pb-2 placeholder:font-semibold focus:border-primary focus:shadow-[0_1px_0_0_var(--color-primary)] focus:outline-none"
-        required></textarea>
+        required
+      ></textarea>
     </div>
   </div>
 
@@ -118,10 +114,14 @@ const { company } = SITE_CONFIG;
       required
     />
     <label for="privacy" class="block text-sm text-gray-600">
-      Acepto la <a
+      Acepto la{' '}
+      <a
         href="/politica-de-privacidad-y-cookies"
-        class="text-primary underline">política de privacidad</a
-      > y el tratamiento de mis datos
+        class="text-primary underline"
+      >
+        política de privacidad
+      </a>{' '}
+      y el tratamiento de mis datos
     </label>
   </div>
 
@@ -135,10 +135,11 @@ const { company } = SITE_CONFIG;
   >
     <span data-form-status-message></span>
     <span data-form-status-fallback hidden>
-      También puedes escribirnos a <a
-        href={`mailto:${company.email}`}
-        class="font-semibold underline">{company.email}</a
-      >.
+      También puedes escribirnos a{' '}
+      <a href={`mailto:${company.email}`} class="font-semibold underline">
+        {company.email}
+      </a>
+      .
     </span>
   </div>
 

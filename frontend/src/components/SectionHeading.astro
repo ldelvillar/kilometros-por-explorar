@@ -22,18 +22,16 @@ const centered = align === 'center';
 ---
 
 <div class:list={[centered && 'mx-auto max-w-[760px] text-center', className]}>
-  {
-    eyebrow && (
-      <span
-        class:list={[
-          'mb-2.5 block text-xs font-extrabold tracking-[0.14em] uppercase',
-          light ? 'text-white/85' : 'text-primary',
-        ]}
-      >
-        {eyebrow}
-      </span>
-    )
-  }
+  {eyebrow && (
+    <span
+      class:list={[
+        'mb-2.5 block text-xs font-extrabold tracking-[0.14em] uppercase',
+        light ? 'text-white/85' : 'text-primary',
+      ]}
+    >
+      {eyebrow}
+    </span>
+  )}
   <Tag
     class:list={[
       'text-2xl leading-[1.12] font-bold tracking-tight lg:text-3xl',

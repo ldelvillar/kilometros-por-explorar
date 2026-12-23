@@ -101,9 +101,7 @@ const currentYear = new Date().getFullYear();
 
 <footer class="border-t border-gray-300 bg-white">
   <div class="mx-auto max-w-7xl px-4 pt-16 pb-12">
-    <div
-      class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-5 lg:gap-12"
-    >
+    <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-5 lg:gap-12">
       <!-- Brand column -->
       <div class="flex flex-col gap-4 lg:col-span-1">
         {/* @ts-expect-error */}
@@ -122,89 +120,79 @@ const currentYear = new Date().getFullYear();
           medida.
         </p>
         <div class="mt-2 flex gap-3">
-          {
-            socials.map(social => (
-              <a
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={social.name}
-                class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 text-gray-600 transition-all duration-200 hover:border-primary hover:bg-primary/10 hover:text-primary"
-              >
-                <social.icon class="h-5 w-5" />
-              </a>
-            ))
-          }
+          {socials.map(social => (
+            <a
+              href={social.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={social.name}
+              class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 text-gray-600 transition-all duration-200 hover:border-primary hover:bg-primary/10 hover:text-primary"
+            >
+              <social.icon class="h-5 w-5" />
+            </a>
+          ))}
         </div>
       </div>
 
       <!-- Link columns -->
-      {
-        columns.map(column => (
-          <div class="flex flex-col gap-3">
-            <p class="text-sm font-bold tracking-widest text-gray-900 uppercase">
-              {column.title}
-            </p>
-            {column.links.map(link =>
-              link.url ? (
-                <a
-                  href={link.url}
-                  class="w-fit text-gray-600 transition-colors duration-200 hover:text-primary"
-                >
-                  {link.title}
-                </a>
-              ) : (
-                <span class="w-fit text-gray-600">{link.title}</span>
-              )
-            )}
-          </div>
-        ))
-      }
+      {columns.map(column => (
+        <div class="flex flex-col gap-3">
+          <p class="text-sm font-bold tracking-widest text-gray-900 uppercase">
+            {column.title}
+          </p>
+          {column.links.map(link =>
+            link.url ? (
+              <a
+                href={link.url}
+                class="w-fit text-gray-600 transition-colors duration-200 hover:text-primary"
+              >
+                {link.title}
+              </a>
+            ) : (
+              <span class="w-fit text-gray-600">{link.title}</span>
+            )
+          )}
+        </div>
+      ))}
 
       <!-- Contact column -->
       <div class="flex min-w-0 flex-col gap-3">
         <p class="text-sm font-bold tracking-widest text-gray-900 uppercase">
           Contacto
         </p>
-        {
-          contactLinks.map(link => (
-            <a
-              href={link.url}
-              target={
-                link.url?.startsWith('mailto:') || link.url?.startsWith('tel:')
-                  ? '_self'
-                  : '_blank'
-              }
-              rel="noopener noreferrer"
-              class="w-fit break-all text-gray-600 transition-colors duration-200 hover:text-primary"
-            >
-              {link.title}
-            </a>
-          ))
-        }
+        {contactLinks.map(link => (
+          <a
+            href={link.url}
+            target={
+              link.url?.startsWith('mailto:') || link.url?.startsWith('tel:')
+                ? '_self'
+                : '_blank'
+            }
+            rel="noopener noreferrer"
+            class="w-fit break-all text-gray-600 transition-colors duration-200 hover:text-primary"
+          >
+            {link.title}
+          </a>
+        ))}
       </div>
     </div>
   </div>
 
   <!-- Bottom bar -->
   <div class="border-t border-gray-100">
-    <div
-      class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-6"
-    >
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-6">
       <p class="text-sm text-gray-500">
         &copy; {currentYear} Kilómetros por Explorar · Hecho a tu medida.
       </p>
       <div class="flex flex-wrap gap-6">
-        {
-          legalLinks.map(link => (
-            <a
-              href={link.url}
-              class="text-sm text-gray-500 transition-colors duration-200 hover:text-primary"
-            >
-              {link.title}
-            </a>
-          ))
-        }
+        {legalLinks.map(link => (
+          <a
+            href={link.url}
+            class="text-sm text-gray-500 transition-colors duration-200 hover:text-primary"
+          >
+            {link.title}
+          </a>
+        ))}
       </div>
     </div>
   </div>

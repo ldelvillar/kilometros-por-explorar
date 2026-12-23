@@ -40,21 +40,15 @@ const readingTime = getReadingTime(post.body);
       <Heading class="mb-4 text-2xl font-bold text-primary">
         {post.data.title}
       </Heading>
-      <p class="mb-4 flex-1 text-neutral-800">
-        {post.data.description}
-      </p>
-      <div
-        class="mb-2 flex flex-wrap items-center justify-between gap-x-2 text-sm text-neutral-500"
-      >
+      <p class="mb-4 flex-1 text-neutral-800">{post.data.description}</p>
+      <div class="mb-2 flex flex-wrap items-center justify-between gap-x-2 text-sm text-neutral-500">
         <span class="inline-flex items-center gap-1.5">
           <Calendar aria-hidden="true" class="size-4.5 text-primary" />
-          {
-            new Date(post.data.date).toLocaleDateString('es-ES', {
-              day: '2-digit',
-              month: 'short',
-              year: 'numeric',
-            })
-          }
+          {new Date(post.data.date).toLocaleDateString('es-ES', {
+            day: '2-digit',
+            month: 'short',
+            year: 'numeric',
+          })}
         </span>
         <span class="inline-flex items-center gap-1.5">
           <Clock aria-hidden="true" class="size-4.5 text-primary" />
