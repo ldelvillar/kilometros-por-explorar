@@ -24,26 +24,24 @@ const sortedPosts = getSortedPosts(posts);
     class="mt-12 mb-4"
   />
 
-  {
-    sortedPosts.length > 0 ? (
-      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {sortedPosts.map(post => (
-          <BlogCard post={post} loading="lazy" />
-        ))}
-      </div>
-    ) : (
-      <p class="text-gray-600">
-        Parece que aún no tenemos ningún artículo para este destino. Échale un
-        vistazo a{' '}
-        <a href="/blog" class="text-primary hover:underline">
-          nuestro blog
-        </a>{' '}
-        o explora{' '}
-        <a href="/destinos" class="text-primary hover:underline">
-          más destinos
-        </a>
-        .
-      </p>
-    )
-  }
+  {sortedPosts.length > 0 ? (
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      {sortedPosts.map(post => (
+        <BlogCard post={post} loading="lazy" />
+      ))}
+    </div>
+  ) : (
+    <p class="text-gray-600">
+      Parece que aún no tenemos ningún artículo para este destino. Échale un
+      vistazo a{' '}
+      <a href="/blog" class="text-primary hover:underline">
+        nuestro blog
+      </a>{' '}
+      o explora{' '}
+      <a href="/destinos" class="text-primary hover:underline">
+        más destinos
+      </a>
+      .
+    </p>
+  )}
 </section>

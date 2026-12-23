@@ -17,11 +17,9 @@ const featuredDestinations = await getCollection('destinations', ({ data }) => {
   />
 
   <div class="grid gap-6 md:grid-cols-3">
-    {
-      featuredDestinations.map(destination => (
-        <DestinationCard destination={destination} />
-      ))
-    }
+    {featuredDestinations.map(destination => (
+      <DestinationCard destination={destination} />
+    ))}
   </div>
 
   <ArrowLink href="/destinos" variant="button" class="mx-auto mt-12">

@@ -1,4 +1,6 @@
-export default function Cross(props: preact.JSX.SVGAttributes<SVGSVGElement>) {
+import type { SVGAttributes } from 'preact';
+
+export default function Cross(props: SVGAttributes<SVGSVGElement>) {
   return (
     <svg
       className="h-5 w-5"

@@ -37,25 +37,35 @@ const schema = getCombinedSchema(pageSchema);
     </p>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        Email: <a
+        Email:{' '}
+        <a
           href={`mailto:${SITE_CONFIG.company.email}`}
-          class="text-primary underline">{SITE_CONFIG.company.email}</a
+          class="text-primary underline"
         >
+          {SITE_CONFIG.company.email}
+        </a>
       </li>
       <li>
-        Teléfonos: <a
+        Teléfonos:{' '}
+        <a
           href={getTelHref(SITE_CONFIG.company.phone)}
-          class="text-primary underline">{SITE_CONFIG.company.phone}</a
-        >, <a
-          href={getTelHref(SITE_CONFIG.company.phone2)}
-          class="text-primary underline">{SITE_CONFIG.company.phone2}</a
+          class="text-primary underline"
         >
+          {SITE_CONFIG.company.phone}
+        </a>
+        ,{' '}
+        <a
+          href={getTelHref(SITE_CONFIG.company.phone2)}
+          class="text-primary underline"
+        >
+          {SITE_CONFIG.company.phone2}
+        </a>
       </li>
       <li>
-        Formulario de contacto: <a
-          href="/contacto"
-          class="text-primary underline">contacto</a
-        >
+        Formulario de contacto:{' '}
+        <a href="/contacto" class="text-primary underline">
+          contacto
+        </a>
       </li>
     </ul>
 
@@ -64,21 +74,24 @@ const schema = getCombinedSchema(pageSchema);
     </h2>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <strong>Datos identificativos:</strong> nombre completo, correo electrónico,
-        teléfono, dirección postal, documento de identidad (para gestiones de viaje).
+        <strong>Datos identificativos:</strong> nombre completo, correo
+        electrónico, teléfono, dirección postal, documento de identidad (para
+        gestiones de viaje).
       </li>
       <li>
-        <strong>Datos de viaje:</strong> preferencias de destino, fechas de viaje,
-        número de viajeros, presupuesto, necesidades especiales, experiencias anteriores
-        de viaje.
+        <strong>Datos de viaje:</strong> preferencias de destino, fechas de
+        viaje, número de viajeros, presupuesto, necesidades especiales,
+        experiencias anteriores de viaje.
       </li>
       <li>
         <strong>Datos de navegación:</strong> dirección IP, tipo de dispositivo,
-        páginas visitadas, destinos consultados, tiempo de permanencia en el sitio.
+        páginas visitadas, destinos consultados, tiempo de permanencia en el
+        sitio.
       </li>
       <li>
-        <strong>Información de contacto:</strong> datos proporcionados a través de
-        formularios de consulta, solicitudes de presupuesto o contratación de servicios.
+        <strong>Información de contacto:</strong> datos proporcionados a través
+        de formularios de consulta, solicitudes de presupuesto o contratación de
+        servicios.
       </li>
     </ul>
 
@@ -87,29 +100,32 @@ const schema = getCombinedSchema(pageSchema);
     </h2>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <strong>Planificación de viajes:</strong> diseñar itinerarios personalizados,
-        gestionar reservas y coordinar servicios turísticos según tus preferencias.
+        <strong>Planificación de viajes:</strong> diseñar itinerarios
+        personalizados, gestionar reservas y coordinar servicios turísticos
+        según tus preferencias.
       </li>
       <li>
         <strong>Gestión comercial:</strong> procesar solicitudes de información,
         elaborar presupuestos y gestionar la contratación de servicios de viaje.
       </li>
       <li>
-        <strong>Comunicación:</strong> mantener contacto durante el proceso de planificación,
-        enviar confirmaciones de reservas y proporcionar asistencia durante el viaje
-        si es necesario.
+        <strong>Comunicación:</strong> mantener contacto durante el proceso de
+        planificación, enviar confirmaciones de reservas y proporcionar
+        asistencia durante el viaje si es necesario.
       </li>
       <li>
-        <strong>Mejora de servicios:</strong> analizar preferencias y experiencias
-        para personalizar futuras recomendaciones y mejorar nuestros servicios.
+        <strong>Mejora de servicios:</strong> analizar preferencias y
+        experiencias para personalizar futuras recomendaciones y mejorar
+        nuestros servicios.
       </li>
       <li>
         <strong>Obligaciones legales:</strong> cumplir con normativas del sector
         turístico, fiscales y de protección de datos.
       </li>
       <li>
-        <strong>Marketing (con consentimiento):</strong> enviar ofertas personalizadas,
-        novedades sobre destinos y promociones especiales relacionadas con viajes.
+        <strong>Marketing (con consentimiento):</strong> enviar ofertas
+        personalizadas, novedades sobre destinos y promociones especiales
+        relacionadas con viajes.
       </li>
     </ul>
 
@@ -121,20 +137,20 @@ const schema = getCombinedSchema(pageSchema);
     </p>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <strong>Consentimiento:</strong> para consultas iniciales, marketing y comunicaciones
-        promocionales.
+        <strong>Consentimiento:</strong> para consultas iniciales, marketing y
+        comunicaciones promocionales.
       </li>
       <li>
         <strong>Ejecución contractual:</strong> para la planificación, gestión y
         prestación de servicios de viaje contratados.
       </li>
       <li>
-        <strong>Interés legítimo:</strong> para mejorar nuestros servicios y proporcionar
-        recomendaciones personalizadas.
+        <strong>Interés legítimo:</strong> para mejorar nuestros servicios y
+        proporcionar recomendaciones personalizadas.
       </li>
       <li>
-        <strong>Obligación legal:</strong> para cumplir con normativas del sector
-        turístico y fiscales.
+        <strong>Obligación legal:</strong> para cumplir con normativas del
+        sector turístico y fiscales.
       </li>
     </ul>
 
@@ -146,17 +162,20 @@ const schema = getCombinedSchema(pageSchema);
     </p>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <strong>Consultas y presupuestos:</strong> 2 años desde la última comunicación.
+        <strong>Consultas y presupuestos:</strong> 2 años desde la última
+        comunicación.
       </li>
       <li>
-        <strong>Datos de clientes activos:</strong> durante la vigencia de la relación
-        comercial y 6 años posteriores para obligaciones fiscales.
+        <strong>Datos de clientes activos:</strong> durante la vigencia de la
+        relación comercial y 6 años posteriores para obligaciones fiscales.
       </li>
       <li>
-        <strong>Marketing (con consentimiento):</strong> hasta la retirada del consentimiento
-        o 3 años sin actividad.
+        <strong>Marketing (con consentimiento):</strong> hasta la retirada del
+        consentimiento o 3 años sin actividad.
       </li>
-      <li><strong>Datos de navegación web:</strong> máximo 2 años.</li>
+      <li>
+        <strong>Datos de navegación web:</strong> máximo 2 años.
+      </li>
     </ul>
 
     <h2 class="mt-8 mb-4 text-2xl font-semibold text-gray-900">
@@ -168,24 +187,25 @@ const schema = getCombinedSchema(pageSchema);
     </p>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <strong>Proveedores turísticos:</strong> hoteles, aerolíneas, empresas de
-        actividades, agencias locales (solo datos necesarios para la reserva).
+        <strong>Proveedores turísticos:</strong> hoteles, aerolíneas, empresas
+        de actividades, agencias locales (solo datos necesarios para la
+        reserva).
       </li>
       <li>
-        <strong>Sistemas de pago:</strong> entidades bancarias y pasarelas de pago
-        para procesar transacciones.
+        <strong>Sistemas de pago:</strong> entidades bancarias y pasarelas de
+        pago para procesar transacciones.
       </li>
       <li>
-        <strong>Seguros de viaje:</strong> compañías aseguradoras para la contratación
-        de pólizas.
+        <strong>Seguros de viaje:</strong> compañías aseguradoras para la
+        contratación de pólizas.
       </li>
       <li>
-        <strong>Autoridades competentes:</strong> cuando sea requerido por ley (inmigración,
-        seguridad, etc.).
+        <strong>Autoridades competentes:</strong> cuando sea requerido por ley
+        (inmigración, seguridad, etc.).
       </li>
       <li>
-        <strong>Proveedores tecnológicos:</strong> servicios de email, CRM y hosting
-        bajo acuerdos de confidencialidad.
+        <strong>Proveedores tecnológicos:</strong> servicios de email, CRM y
+        hosting bajo acuerdos de confidencialidad.
       </li>
     </ul>
     <p class="mb-4 text-gray-700">
@@ -203,17 +223,17 @@ const schema = getCombinedSchema(pageSchema);
     </p>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <strong>Destinos de viaje:</strong> hoteles y proveedores locales en el país
-        de destino necesitan ciertos datos para confirmar reservas.
+        <strong>Destinos de viaje:</strong> hoteles y proveedores locales en el
+        país de destino necesitan ciertos datos para confirmar reservas.
       </li>
       <li>
-        <strong>Servicios tecnológicos:</strong> algunos proveedores de servicios
-        (email, CRM) pueden tener servidores en países terceros con decisión de adecuación
-        o cláusulas contractuales tipo.
+        <strong>Servicios tecnológicos:</strong> algunos proveedores de
+        servicios (email, CRM) pueden tener servidores en países terceros con
+        decisión de adecuación o cláusulas contractuales tipo.
       </li>
       <li>
-        <strong>Requisitos legales:</strong> autoridades de inmigración y seguridad
-        del país de destino pueden requerir datos del viajero.
+        <strong>Requisitos legales:</strong> autoridades de inmigración y
+        seguridad del país de destino pueden requerir datos del viajero.
       </li>
     </ul>
     <p class="mb-4 text-gray-700">
@@ -237,31 +257,43 @@ const schema = getCombinedSchema(pageSchema);
     </p>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        Email: <a
+        Email:{' '}
+        <a
           href={`mailto:${SITE_CONFIG.company.email}`}
-          class="text-primary underline">{SITE_CONFIG.company.email}</a
+          class="text-primary underline"
         >
+          {SITE_CONFIG.company.email}
+        </a>
       </li>
       <li>
-        Teléfonos: <a
+        Teléfonos:{' '}
+        <a
           href={getTelHref(SITE_CONFIG.company.phone)}
-          class="text-primary underline">{SITE_CONFIG.company.phone}</a
-        >, <a
-          href={getTelHref(SITE_CONFIG.company.phone2)}
-          class="text-primary underline">{SITE_CONFIG.company.phone2}</a
+          class="text-primary underline"
         >
+          {SITE_CONFIG.company.phone}
+        </a>
+        ,{' '}
+        <a
+          href={getTelHref(SITE_CONFIG.company.phone2)}
+          class="text-primary underline"
+        >
+          {SITE_CONFIG.company.phone2}
+        </a>
       </li>
       <li>
-        Formulario web: <a href="/contacto" class="text-primary underline"
-          >formulario de contacto</a
-        >
+        Formulario web:{' '}
+        <a href="/contacto" class="text-primary underline">
+          formulario de contacto
+        </a>
       </li>
     </ul>
     <p class="mb-4 text-gray-700">
-      <strong>Importante para viajeros:</strong> Ten en cuenta que algunos derechos
-      (como la supresión) pueden estar limitados una vez iniciado el proceso de reserva
-      o durante un viaje activo, debido a obligaciones contractuales con proveedores
-      turísticos y requisitos legales de las autoridades de destino.
+      <strong>Importante para viajeros:</strong> Ten en cuenta que algunos
+      derechos (como la supresión) pueden estar limitados una vez iniciado el
+      proceso de reserva o durante un viaje activo, debido a obligaciones
+      contractuales con proveedores turísticos y requisitos legales de las
+      autoridades de destino.
     </p>
 
     <h2 class="mt-8 mb-4 text-2xl font-semibold text-gray-900">8. Seguridad</h2>
@@ -298,8 +330,10 @@ const schema = getCombinedSchema(pageSchema);
       Este sitio web utiliza cookies analíticas de terceros (Google Analytics)
       para mejorar tu experiencia y entender cómo interactúas con nuestro
       contenido.
-      <strong>Solo instalamos cookies tras tu consentimiento explícito</strong> mediante
-      nuestro banner de cookies.
+      <strong>
+        Solo instalamos cookies tras tu consentimiento explícito
+      </strong>{' '}
+      mediante nuestro banner de cookies.
     </p>
     <h3 class="mt-6 mb-2 text-xl font-semibold text-gray-900">
       ¿Qué son las cookies?
@@ -317,8 +351,12 @@ const schema = getCombinedSchema(pageSchema);
       <strong>En tu primera visita</strong>, verás un banner que te permite:
     </p>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
-      <li><strong>Aceptar</strong>: autorizas el uso de cookies analíticas</li>
-      <li><strong>Rechazar</strong>: navegas sin cookies analíticas</li>
+      <li>
+        <strong>Aceptar</strong>: autorizas el uso de cookies analíticas
+      </li>
+      <li>
+        <strong>Rechazar</strong>: navegas sin cookies analíticas
+      </li>
     </ul>
     <p class="mb-4 text-gray-700">
       Tu elección se guarda en tu navegador y se respeta en futuras visitas.
@@ -343,14 +381,15 @@ const schema = getCombinedSchema(pageSchema);
     </h3>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <b>Cookies de preferencias (técnicas):</b> guardan tu elección sobre el consentimiento
-        de cookies. Estas son estrictamente necesarias y no requieren consentimiento.
+        <b>Cookies de preferencias (técnicas):</b> guardan tu elección sobre el
+        consentimiento de cookies. Estas son estrictamente necesarias y no
+        requieren consentimiento.
       </li>
       <li>
-        <b>Google Analytics (analíticas):</b> solo se instalan si aceptas. Nos ayudan
-        a entender qué contenido es más útil, qué destinos interesan más y cómo mejorar
-        la navegación. Son cookies de terceros procesadas por Google LLC bajo su
-        política de privacidad.
+        <b>Google Analytics (analíticas):</b> solo se instalan si aceptas. Nos
+        ayudan a entender qué contenido es más útil, qué destinos interesan más
+        y cómo mejorar la navegación. Son cookies de terceros procesadas por
+        Google LLC bajo su política de privacidad.
       </li>
     </ul>
 
@@ -365,8 +404,9 @@ const schema = getCombinedSchema(pageSchema);
       <li>Ubicación aproximada (ciudad/región, nunca dirección exacta)</li>
     </ul>
     <p class="mb-4 text-gray-700">
-      Google Analytics <strong>no</strong> recopila información personal identificable
-      (nombre, email, teléfono). Los datos son agregados y anónimos. Consulta la
+      Google Analytics <strong>no</strong> recopila información personal
+      identificable (nombre, email, teléfono). Los datos son agregados y
+      anónimos. Consulta la
       <a
         href="https://policies.google.com/privacy"
         target="_blank"
@@ -374,7 +414,8 @@ const schema = getCombinedSchema(pageSchema);
         class="text-primary underline"
       >
         Política de Privacidad de Google
-      </a> para más información.
+      </a>{' '}
+      para más información.
     </p>
 
     <h3 class="mt-6 mb-2 text-xl font-semibold text-gray-900">
@@ -386,14 +427,16 @@ const schema = getCombinedSchema(pageSchema);
     </p>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <strong>Chrome:</strong> Configuración → Privacidad y seguridad → Cookies
+        <strong>Chrome:</strong> Configuración → Privacidad y seguridad →
+        Cookies
       </li>
       <li>
-        <strong>Firefox:</strong> Opciones → Privacidad y seguridad → Cookies y datos
+        <strong>Firefox:</strong> Opciones → Privacidad y seguridad → Cookies y
+        datos
       </li>
       <li>
-        <strong>Safari:</strong> Preferencias → Privacidad → Gestionar datos de sitios
-        web
+        <strong>Safari:</strong> Preferencias → Privacidad → Gestionar datos de
+        sitios web
       </li>
       <li>
         <strong>Edge:</strong> Configuración → Privacidad → Cookies y permisos
@@ -412,13 +455,13 @@ const schema = getCombinedSchema(pageSchema);
     </p>
     <ul class="mb-4 list-disc pl-6 text-gray-700">
       <li>
-        <strong>Cookie de consentimiento:</strong> persistente, se mantiene hasta
-        que borres los datos del sitio
+        <strong>Cookie de consentimiento:</strong> persistente, se mantiene
+        hasta que borres los datos del sitio
       </li>
       <li>
-        <strong>Cookies de Google Analytics:</strong> algunas son de sesión (se eliminan
-        al cerrar el navegador) y otras persisten hasta 2 años para medir visitantes
-        recurrentes
+        <strong>Cookies de Google Analytics:</strong> algunas son de sesión (se
+        eliminan al cerrar el navegador) y otras persisten hasta 2 años para
+        medir visitantes recurrentes
       </li>
     </ul>
 
@@ -439,10 +482,14 @@ const schema = getCombinedSchema(pageSchema);
     </h3>
     <p class="mb-4 text-gray-700">
       Si tienes dudas sobre nuestra política de cookies o deseas más
-      información, contacta con nosotros en <a
+      información, contacta con nosotros en{' '}
+      <a
         href={`mailto:${SITE_CONFIG.company.email}`}
-        class="text-primary underline">{SITE_CONFIG.company.email}</a
-      >.
+        class="text-primary underline"
+      >
+        {SITE_CONFIG.company.email}
+      </a>
+      .
     </p>
   </main>
 </Layout>

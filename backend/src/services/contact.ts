@@ -1,8 +1,7 @@
 import { CONFIG } from '../config/index.ts';
 
 export type ContactResult =
-  | { success: true }
-  | { success: false; error: string };
+  { success: true } | { success: false; error: string };
 
 export interface ContactPayload {
   name: string;

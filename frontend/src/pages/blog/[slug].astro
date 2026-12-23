@@ -132,48 +132,40 @@ const schema = getCombinedSchema(
     </div>
 
     <!-- Content -->
-    <div
-      class="relative z-10 mx-auto -mt-12 max-w-4xl bg-white px-4 sm:px-6 md:-mt-16 lg:-mt-20 lg:px-8"
-    >
+    <div class="relative z-10 mx-auto -mt-12 max-w-4xl bg-white px-4 sm:px-6 md:-mt-16 lg:-mt-20 lg:px-8">
       <!-- Header -->
       <header class="mb-8 pt-8 text-center md:pt-12">
-        <div
-          class="mb-4 flex flex-wrap items-center justify-center gap-4 text-neutral-600"
-        >
+        <div class="mb-4 flex flex-wrap items-center justify-center gap-4 text-neutral-600">
           <span class="inline-flex items-center gap-1.5">
             <Calendar class="size-4.5 text-primary" />
             <time datetime={post.data.date.toISOString()}>
-              {
-                post.data.date.toLocaleDateString('es-ES', {
-                  year: 'numeric',
-                  month: 'long',
-                  day: 'numeric',
-                })
-              }
+              {post.data.date.toLocaleDateString('es-ES', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric',
+              })}
             </time>
           </span>
           <span class="inline-flex items-center gap-1.5">
             <Clock class="size-4.5 text-primary" />
             <span>{readingTime} min de lectura</span>
           </span>
-          {
-            post.data.updatedDate && (
-              <span class="inline-flex items-center gap-2 rounded-full bg-[#00a055]/9 px-3.5 py-[5px] text-sm font-bold text-[#00733d]">
-                <span
-                  class="size-[5px] shrink-0 rounded-full bg-[#00a055]"
-                  aria-hidden="true"
-                />
-                Actualizado
-                <time datetime={post.data.updatedDate.toISOString()}>
-                  {post.data.updatedDate.toLocaleDateString('es-ES', {
-                    day: '2-digit',
-                    month: 'short',
-                    year: 'numeric',
-                  })}
-                </time>
-              </span>
-            )
-          }
+          {post.data.updatedDate && (
+            <span class="inline-flex items-center gap-2 rounded-full bg-[#00a055]/9 px-3.5 py-[5px] text-sm font-bold text-[#00733d]">
+              <span
+                class="size-[5px] shrink-0 rounded-full bg-[#00a055]"
+                aria-hidden="true"
+              />
+              Actualizado
+              <time datetime={post.data.updatedDate.toISOString()}>
+                {post.data.updatedDate.toLocaleDateString('es-ES', {
+                  day: '2-digit',
+                  month: 'short',
+                  year: 'numeric',
+                })}
+              </time>
+            </span>
+          )}
         </div>
         <h1 class="text-3xl font-bold text-gray-900 md:text-4xl">
           {post.data.title}
@@ -210,22 +202,20 @@ const schema = getCombinedSchema(
     </div>
 
     <!-- Related articles -->
-    {
-      sortedRelatedPosts.length > 0 && (
-        <div class="mx-auto mb-16 max-w-4xl px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            eyebrow="Sigue explorando"
-            title="Artículos relacionados"
-            class="mb-8"
-          />
-          <div class="grid gap-8 md:grid-cols-2">
-            {sortedRelatedPosts.map(post => (
-              <BlogCard post={post} loading="lazy" />
-            ))}
-          </div>
+    {sortedRelatedPosts.length > 0 && (
+      <div class="mx-auto mb-16 max-w-4xl px-4 sm:px-6 lg:px-8">
+        <SectionHeading
+          eyebrow="Sigue explorando"
+          title="Artículos relacionados"
+          class="mb-8"
+        />
+        <div class="grid gap-8 md:grid-cols-2">
+          {sortedRelatedPosts.map(post => (
+            <BlogCard post={post} loading="lazy" />
+          ))}
         </div>
-      )
-    }
+      </div>
+    )}
     <CTA />
   </main>
 

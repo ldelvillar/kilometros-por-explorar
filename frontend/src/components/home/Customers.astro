@@ -15,11 +15,9 @@ const customers = await getCollection('customers', ({ data }) => data.featured);
   />
 
   <div class="grid gap-8 md:grid-cols-3">
-    {
-      customers.map(customer => (
-        <FeaturedCustomerCard customer={customer} loading="lazy" />
-      ))
-    }
+    {customers.map(customer => (
+      <FeaturedCustomerCard customer={customer} loading="lazy" />
+    ))}
   </div>
 
   <ArrowLink href="/viajeros" variant="button" class="mx-auto mt-12">

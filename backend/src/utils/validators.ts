@@ -1,6 +1,5 @@
 export type ValidationResult =
-  | { valid: true; message: string }
-  | { valid: false; error: string };
+  { valid: true; message: string } | { valid: false; error: string };
 
 // Validar que el mensaje sea válido
 export const validateMessage = (message: unknown): ValidationResult => {

@@ -59,43 +59,35 @@ const schema = getCombinedSchema(
         title="Viajeros satisfechos"
         class="mb-5"
       />
-      <p
-        class="mx-auto mb-8 max-w-[640px] text-center text-lg leading-relaxed text-gray-600"
-      >
+      <p class="mx-auto mb-8 max-w-[640px] text-center text-lg leading-relaxed text-gray-600">
         Conoce historias de viajeros que han encontrado su destino ideal gracias
         a Kilómetros por Explorar.
       </p>
 
       <h2 class="sr-only">Viajeros destacados</h2>
 
-      <div
-        class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-14 lg:grid-cols-3"
-      >
-        {
-          featuredCustomers.map(customer => (
-            <FeaturedCustomerCard customer={customer} loading="eager" />
-          ))
-        }
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-14 lg:grid-cols-3">
+        {featuredCustomers.map(customer => (
+          <FeaturedCustomerCard customer={customer} loading="eager" />
+        ))}
       </div>
     </section>
 
-    {
-      otherCustomers.length > 0 && (
-        <section class="mx-auto max-w-7xl px-4 pt-16 pb-6 lg:px-8">
-          <div class="mb-6">
-            <SectionHeading
-              eyebrow="Otros viajeros"
-              title="Más historias"
-              class="mb-3.5"
-            />
-          </div>
-          <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-14 lg:grid-cols-3">
-            {otherCustomers.map(customer => (
-              <CustomerCard customer={customer} loading="lazy" />
-            ))}
-          </div>
-        </section>
-      )
-    }
+    {otherCustomers.length > 0 && (
+      <section class="mx-auto max-w-7xl px-4 pt-16 pb-6 lg:px-8">
+        <div class="mb-6">
+          <SectionHeading
+            eyebrow="Otros viajeros"
+            title="Más historias"
+            class="mb-3.5"
+          />
+        </div>
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-14 lg:grid-cols-3">
+          {otherCustomers.map(customer => (
+            <CustomerCard customer={customer} loading="lazy" />
+          ))}
+        </div>
+      </section>
+    )}
   </main>
 </Layout>

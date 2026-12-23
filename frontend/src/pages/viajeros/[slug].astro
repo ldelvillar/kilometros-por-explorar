@@ -132,26 +132,22 @@ const schema = getCombinedSchema(
       </div>
 
       <!-- Hero Title -->
-      <h1
-        class="mb-10 text-3xl font-bold text-gray-900 md:text-[42px] md:leading-14 lg:mb-18 lg:text-5xl"
-      >
+      <h1 class="mb-10 text-3xl font-bold text-gray-900 md:text-[42px] md:leading-14 lg:mb-18 lg:text-5xl">
         {customer.data.title}
       </h1>
 
       <!-- Key Metrics -->
       <div class="mb-8 grid grid-cols-2 gap-6 md:grid-cols-4">
-        {
-          customer.data.metrics.map((metric, index) => (
-            <div
-              class={`flex flex-col items-center justify-center md:p-4 ${index < 3 ? 'md:border-r md:border-gray-100' : ''}`}
-            >
-              <span class="mb-2 bg-gradient-to-b from-blue-700 to-primary bg-clip-text font-blimone text-3xl font-bold text-transparent md:text-5xl">
-                {metric.value}
-              </span>
-              <p class="text-center text-lg text-gray-600">{metric.label}</p>
-            </div>
-          ))
-        }
+        {customer.data.metrics.map((metric, index) => (
+          <div
+            class={`flex flex-col items-center justify-center md:p-4 ${index < 3 ? 'md:border-r md:border-gray-100' : ''}`}
+          >
+            <span class="mb-2 bg-gradient-to-b from-blue-700 to-primary bg-clip-text font-blimone text-3xl font-bold text-transparent md:text-5xl">
+              {metric.value}
+            </span>
+            <p class="text-center text-lg text-gray-600">{metric.label}</p>
+          </div>
+        ))}
       </div>
 
       <!-- Image -->

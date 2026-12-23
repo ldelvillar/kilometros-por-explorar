@@ -16,7 +16,9 @@ const recentPosts = getSortedPosts(await getCollection('blog')).slice(0, 3);
   />
 
   <div class="grid gap-6 md:grid-cols-3">
-    {recentPosts.map(post => <BlogCard post={post} loading="lazy" />)}
+    {recentPosts.map(post => (
+      <BlogCard post={post} loading="lazy" />
+    ))}
   </div>
 
   <ArrowLink href="/blog" variant="button" class="mx-auto mt-12">

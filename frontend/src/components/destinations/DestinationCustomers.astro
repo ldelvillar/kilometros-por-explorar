@@ -15,19 +15,17 @@ const relatedCustomers = await getCollection('customers', ({ data }) => {
 });
 ---
 
-{
-  relatedCustomers.length === 0 ? null : (
-    <section class="mx-auto max-w-7xl px-4 pt-4">
-      <SectionHeading
-        eyebrow="Viajeros"
-        title="Viajeros que realizaron este viaje"
-        class="mt-12 mb-4"
-      />
-      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {relatedCustomers.map(customer => (
-          <CustomerCard customer={customer} loading="lazy" />
-        ))}
-      </div>
-    </section>
-  )
-}
+{relatedCustomers.length === 0 ? null : (
+  <section class="mx-auto max-w-7xl px-4 pt-4">
+    <SectionHeading
+      eyebrow="Viajeros"
+      title="Viajeros que realizaron este viaje"
+      class="mt-12 mb-4"
+    />
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      {relatedCustomers.map(customer => (
+        <CustomerCard customer={customer} loading="lazy" />
+      ))}
+    </div>
+  </section>
+)}
