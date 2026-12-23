@@ -4,8 +4,7 @@ import { validateMessage } from '../utils/validators.ts';
 import { createSystemPrompt } from '../utils/prompts.ts';
 
 export type ChatbotResult =
-  | { success: true; message: string }
-  | { success: false; error: string };
+  { success: true; message: string } | { success: false; error: string };
 
 const GENERIC_ERROR =
   'Error procesando tu mensaje. Por favor, intenta de nuevo.';
