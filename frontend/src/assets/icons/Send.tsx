@@ -1,4 +1,6 @@
-export default function Send(props: preact.JSX.SVGAttributes<SVGSVGElement>) {
+import type { SVGAttributes } from 'preact';
+
+export default function Send(props: SVGAttributes<SVGSVGElement>) {
   return (
     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" {...props}>
       <path
