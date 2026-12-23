@@ -24,8 +24,9 @@ export default function CookieBanner() {
     // Inicializar GA
     script.onload = () => {
       (window as any).dataLayer = (window as any).dataLayer || [];
-      function gtag(...args: any[]) {
-        (window as any).dataLayer.push(args);
+      function gtag(..._args: any[]) {
+        // gtag.js ignores plain arrays: it needs the arguments object.
+        (window as any).dataLayer.push(arguments);
       }
       gtag('js', new Date());
       gtag('config', 'G-ZZJC1BHPKM');
