@@ -4,5 +4,7 @@ if (fs.existsSync('.env')) process.loadEnvFile();
 
 export const CONFIG = {
   PORT: Number(process.env.PORT) || 3000,
-  CONTACT_WEBHOOK_URL: process.env.CONTACT_WEBHOOK_URL,
+  RESEND_API_KEY: process.env.RESEND_API_KEY,
+  CONTACT_EMAIL_FROM: process.env.CONTACT_EMAIL_FROM,
+  CONTACT_EMAIL_TO: process.env.CONTACT_EMAIL_TO,
 };

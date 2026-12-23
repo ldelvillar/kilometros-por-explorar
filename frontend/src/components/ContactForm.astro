@@ -249,7 +249,7 @@ const { company } = SITE_CONFIG;
         event.preventDefault();
         hideStatus();
 
-        // Descarta el envío sin llegar al webhook: honeypot relleno o
+        // Descarta el envío sin llegar al servidor: honeypot relleno o
         // formulario enviado demasiado rápido para ser humano.
         if (honeypot?.value || Date.now() - renderedAt < MIN_FILL_MS) {
           // Se vacía para que un reintento funcione: si un gestor de
