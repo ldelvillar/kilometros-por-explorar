@@ -10,3 +10,10 @@ onlyBuiltDependencies:
 packages:
   - frontend
   - backend
+
+# astro2tsx needs this runtime but doesn't declare it; without the pin pnpm
+# resolves an incompatible 2.x beta and `astro check` crashes.
+packageExtensions:
+  '@astrojs/astro2tsx@0.1.3':
+    dependencies:
+      '@emnapi/runtime': 1.11.3
