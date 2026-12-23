@@ -371,4 +371,4 @@ Pero sobre todo, volverás con una apreciación profunda de una cultura milenari
 
 Diseñamos tu ruta por Marruecos desde cero y nos encargamos de reservar cada servicio: vuelos, alojamientos, transporte y actividades. Además, te damos recomendaciones a medida y te acompañamos durante el viaje con nuestra app móvil.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

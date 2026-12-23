@@ -165,4 +165,4 @@ En **Kilómetros por Explorar** diseñamos tu ruta por Escocia desde cero y nos 
 
 Además, te recomendamos dónde comer bien gastando poco y te entregamos el viaje completo en una app móvil. Tienes más ideas para tu escapada en nuestra página de [Edimburgo](/destinos/edimburgo).
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

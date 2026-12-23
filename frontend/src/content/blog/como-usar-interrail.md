@@ -409,4 +409,4 @@ Si tienes entre 18 y 28 años, algo de tiempo y presupuesto moderado, nuestro co
 
 Diseñamos tu ruta desde cero y nos encargamos de reservar cada servicio: vuelos, alojamiento, transporte y actividades. Además, te damos recomendaciones a tu medida y una app móvil para llevar el viaje en el bolsillo.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

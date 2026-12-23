@@ -248,4 +248,4 @@ Japón cuesta dinero, pero cada euro que gastas te lleva a experiencias que no e
 
 Diseñamos tu ruta por [Japón](/destinos/japon) desde cero y nos encargamos de reservar vuelos, alojamiento, transporte y actividades. Te pasamos recomendaciones propias y la app móvil para que lleves todo el viaje en el bolsillo.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

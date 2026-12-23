@@ -244,4 +244,4 @@ Llegas a casa con la sensación de haber visto la isla entera, y con la certeza 
 
 Diseñamos tu ruta por Islandia desde cero, según la temporada y lo que quieras ver, y nos encargamos de reservar vuelos, alojamientos, transporte y actividades. Además, te damos recomendaciones y una app móvil para llevar todo el viaje en el bolsillo.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

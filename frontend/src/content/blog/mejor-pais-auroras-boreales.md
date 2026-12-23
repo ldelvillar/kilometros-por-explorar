@@ -383,4 +383,4 @@ Veas una aurora tenue o una tormenta auroral que ilumina todo el cielo con corti
 
 Diseñamos tu ruta desde cero y nos encargamos de reservar todo: vuelos, alojamientos, transporte y actividades. Además, te damos recomendaciones y la app móvil para tener el viaje a mano.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

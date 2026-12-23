@@ -121,4 +121,4 @@ Lo que separa un buen viaje de uno frustrante en las Dolomitas no tiene nada de 
 
 Si quieres ir a las Dolomitas sin pelearte con cupos, reservas y horarios, diseñamos tu viaje por el [norte de Italia](/destinos/norte-italia) desde cero y nos encargamos de reservar vuelos, alojamientos, transporte y actividades. Además, te pasamos nuestras recomendaciones y una app para llevar todo el viaje en el móvil.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

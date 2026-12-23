@@ -244,4 +244,4 @@ El valor de un viaje no se mide en euros gastados sino en experiencias vividas. 
 
 Nosotros diseñamos tu ruta desde cero y nos encargamos de reservar todo: vuelos, alojamientos, transporte y actividades. Te damos recomendaciones de cada ciudad y tienes todo el viaje en la app móvil, para que solo te ocupes de disfrutarlo.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

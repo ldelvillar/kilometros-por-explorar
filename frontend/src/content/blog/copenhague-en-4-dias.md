@@ -239,4 +239,4 @@ Su gracia está en los contrastes: palacios reales y comunas alternativas, tradi
 
 Si prefieres no pasar horas comparando vuelos, alojamientos y entradas, nosotros diseñamos una ruta desde cero para ti y nos encargamos de reservarlo todo: vuelos, alojamientos, transporte y actividades. Además, te damos recomendaciones y una app móvil para llevar el viaje a mano.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

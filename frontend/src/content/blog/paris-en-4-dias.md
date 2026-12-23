@@ -202,4 +202,4 @@ Si todavía comparas ciudades, repasamos [las mejores ciudades europeas](/blog/m
 
 Diseñamos desde cero tu [viaje a París](/destinos/paris): la ruta, el orden de los días según los cierres y las recomendaciones, y nos encargamos de reservar vuelos, alojamiento, transporte y actividades. Todo lo tendrás en la app móvil, sin pelearte con entradas ni franjas horarias.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

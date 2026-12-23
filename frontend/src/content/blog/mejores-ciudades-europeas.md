@@ -162,4 +162,4 @@ Sabemos que muchos echaréis de menos París, Roma, Barcelona o Viena. Las hemos
 
 Diseñamos tu ruta desde cero y nos encargamos de reservar vuelos, alojamiento, transporte y actividades. Además, te damos recomendaciones y una app móvil para llevarlo todo a mano durante el viaje.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

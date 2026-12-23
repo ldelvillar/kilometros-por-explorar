@@ -161,4 +161,4 @@ Sabemos que planificar cinco días de visitas calculadas en Roma puede volverse 
 
 Por eso en Kilómetros por Explorar diseñamos tu ruta desde cero y nos encargamos de reservar vuelos, alojamiento, transporte y actividades. Te sumamos recomendaciones de lugares donde comen los romanos, todo reunido de forma sencilla en nuestra app móvil.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

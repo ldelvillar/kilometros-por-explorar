@@ -304,4 +304,4 @@ Nuestro consejo final: si puedes, visita al menos dos o tres mercados en el mism
 
 Diseñamos tu ruta de mercados navideños desde cero, nos encargamos de reservar vuelos, alojamiento, transporte y actividades, y te damos recomendaciones y la app móvil para llevarlo todo a mano.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

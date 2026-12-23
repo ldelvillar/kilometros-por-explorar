@@ -93,7 +93,7 @@ The article ends with this structure, with no "Para terminar" style summary:
 1. A closing H2 section of 1-2 paragraphs: a personal, pragmatic or motivational reflection that connects with the reader.
 2. A CTA subheading: `### ¿Quieres este viaje, pero mejorado?` or a close variant.
 3. A short pitch for the service: a route designed from scratch, every booking handled by us (flights, stays, transport, activities), recommendations and the mobile app.
-4. The final line, exactly: `[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)`
+4. The final line, exactly: `[Reserva aquí tu llamada gratuita sin compromiso](/contacto)`
 
 ## 8. Frontmatter
 

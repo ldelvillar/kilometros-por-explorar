@@ -218,4 +218,4 @@ Ocho días es el tiempo mínimo pero suficiente para explorar esta mágica isla.
 
 Si estás decidido a visitar Islandia pero no sabes por dónde empezar, **estamos aquí para ayudarte**. Diseñamos tu ruta desde cero, nos encargamos de reservar vuelos, alojamientos, transporte y actividades, y te damos recomendaciones y la app móvil para llevarlo todo a mano.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

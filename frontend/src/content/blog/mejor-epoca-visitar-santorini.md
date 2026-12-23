@@ -620,4 +620,4 @@ Para la mayoría de viajeros, las temporadas medias (primavera u otoño) ofrecen
 
 Si queréis ir a Santorini en la fecha que mejor encaje con vuestras prioridades, diseñamos la ruta desde cero y nos encargamos de reservar vuestros vuelos, alojamientos, transporte y actividades. Además, os damos recomendaciones y una app móvil para llevar el viaje a mano.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

@@ -239,4 +239,4 @@ Estambul no es solo una ciudad en dos continentes: es un puente entre pasado y f
 
 Si prefieres no cuadrar a mano cierres, ferries y entradas, nosotros diseñamos tu ruta desde cero, con recomendaciones y una app móvil para llevarla contigo, y nos encargamos de reservar todo: vuelos, alojamiento, transporte y actividades.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

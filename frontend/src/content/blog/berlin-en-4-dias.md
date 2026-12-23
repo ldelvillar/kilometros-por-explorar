@@ -175,4 +175,4 @@ La magia de Berlín está en sus contradicciones: trágica historia y espíritu 
 
 Diseñamos tu ruta por Berlín desde cero y nos encargamos de reservar cada detalle: vuelos, alojamiento, transporte y actividades. Además, te damos recomendaciones a tu medida y una app móvil para llevar todo el viaje en el bolsillo. Si quieres sumar otra capital, mira nuestra guía de [Praga en cinco días](/blog/praga-en-5-dias).
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

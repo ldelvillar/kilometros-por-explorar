@@ -237,4 +237,4 @@ Esta ciudad enseña que el lujo no está en el exceso sino en la calidad, el dis
 
 Te diseñamos una ruta desde cero, a tu medida, y nos encargamos de reservar todo: vuelos, alojamiento, transporte y actividades. Además, te damos recomendaciones personalizadas y una app móvil para llevar el viaje en el bolsillo.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

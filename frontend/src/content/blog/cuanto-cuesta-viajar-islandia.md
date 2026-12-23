@@ -236,4 +236,4 @@ En Kilómetros por Explorar diseñamos tu viaje a Islandia desde cero y nos enca
 - Te damos recomendaciones para cada tramo.
 - Te entregamos todo en una app móvil.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

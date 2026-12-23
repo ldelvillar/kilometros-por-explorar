@@ -157,4 +157,4 @@ Si quieres alargarlo, Verona y Venecia quedan de camino a los aeropuertos, y son
 
 Si te apetece hacer esta ruta pero no quieres pelearte con reservas, gestiones y horarios, diseñamos tu viaje a las Dolomitas desde cero y nos encargamos de reservar vuelos, alojamientos, transporte y actividades. Además, te pasamos recomendaciones y una app para llevar todo en el móvil.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

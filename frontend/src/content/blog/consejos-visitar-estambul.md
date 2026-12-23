@@ -139,4 +139,4 @@ Siguiendo estos consejos prácticos, podréis disfrutar de Estambul como se mere
 
 Si estás decidido a visitar Estambul pero no sabes por dónde empezar, diseñamos tu ruta desde cero y nos encargamos de reservar vuelos, alojamiento, traslados y actividades. Además, te damos recomendaciones y una app móvil para llevarlo todo a mano.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

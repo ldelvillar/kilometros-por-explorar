@@ -262,4 +262,4 @@ Londres te hace sentir pequeño frente a su historia y sus monumentos imperiales
 
 Diseñamos tu ruta por Londres desde cero y nos encargamos de reservar cada detalle: vuelos, alojamiento, transporte y actividades. Además, te damos recomendaciones a tu medida y una app móvil para llevar todo el viaje en el bolsillo.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

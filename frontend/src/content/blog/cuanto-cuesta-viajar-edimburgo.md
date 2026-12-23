@@ -174,4 +174,4 @@ Si Edimburgo es uno de esos sitios que siempre has tenido en mente, pero odias p
 
 Diseñamos desde cero una ruta a tu medida y nos encargamos de reservar todo: vuelos, alojamiento, transporte y actividades. Te damos recomendaciones y una app móvil para llevar el viaje en el bolsillo.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

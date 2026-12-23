@@ -325,4 +325,4 @@ Si después sigues por Europa central, nuestra guía de [Praga en cinco días](/
 
 Diseñamos tu ruta por Cracovia desde cero y nos encargamos de reservar cada servicio: vuelos, alojamiento, transporte y actividades. Además, te damos recomendaciones a tu medida y una app móvil para llevar el viaje en el bolsillo. Descubre cómo es [viajar a Cracovia a tu medida](/destinos/cracovia).
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

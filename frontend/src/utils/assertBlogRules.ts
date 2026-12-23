@@ -38,7 +38,7 @@ const WARNING_TITLE = '> [!WARNING/Nota importante]';
 const WARNING_TEXT =
   '> Los precios, horarios y normativas pueden cambiar. Verifica siempre en webs oficiales antes de tu viaje.';
 const FINAL_CTA =
-  '[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)';
+  '[Reserva aquí tu llamada gratuita sin compromiso](/contacto)';
 
 // Whole-word, case-insensitive match that also respects accented letters.
 const wordRegex = (terms: string[]) =>

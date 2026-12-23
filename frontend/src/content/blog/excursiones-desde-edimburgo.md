@@ -193,4 +193,4 @@ Si después de leer este artículo sigues dudando, es normal: hay muchas opcione
 
 En Kilómetros por Explorar diseñamos tu ruta por Escocia desde cero, a tu ritmo y con tus preferencias, y nos encargamos de reservar todo: vuelos, alojamientos, transporte y actividades. Además te damos recomendaciones y una app móvil para llevar el viaje en el bolsillo.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

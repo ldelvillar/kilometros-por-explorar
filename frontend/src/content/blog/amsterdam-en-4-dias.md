@@ -221,4 +221,4 @@ Como dicen los holandeses, "Doe maar gewoon, dan doe je al gek genoeg": simpleme
 
 Diseñamos tu ruta desde cero y nos encargamos de reservar cada detalle: vuelos, alojamiento, transporte y actividades. Recibes recomendaciones a tu medida y una app en el móvil con todo el viaje organizado.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

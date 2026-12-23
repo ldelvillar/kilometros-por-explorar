@@ -174,4 +174,4 @@ El verano tiene argumentos sólidos: es más accesible, más cómodo y permite v
 
 No tienes por qué elegir a ciegas. En Kilómetros por Explorar diseñamos tu ruta por [Islandia](/destinos/islandia) desde cero y nos encargamos de reservar vuelos, alojamientos, transporte y actividades, con recomendaciones y una app para llevar todo el viaje en el móvil. Cuéntanos qué priorizas y te ayudaremos a elegir si todavía no te has decidido.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)

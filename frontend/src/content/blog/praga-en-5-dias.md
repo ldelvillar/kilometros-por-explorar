@@ -216,4 +216,4 @@ La magia de Praga está en sus detalles: una torre dorada iluminada al atardecer
 
 Diseñamos tu ruta desde cero y nos encargamos de reservar vuelos, alojamientos, transporte y actividades. Además, te damos recomendaciones locales y una app móvil con todo el viaje a mano.
 
-[Reserva aquí tu videollamada gratuita de diagnóstico](/contacto)
+[Reserva aquí tu llamada gratuita sin compromiso](/contacto)
