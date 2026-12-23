@@ -41,7 +41,7 @@ const schema = getCombinedSchema(pageSchema);
         <b>Correo electrónico:</b>
         <a
           href={`mailto:${SITE_CONFIG.company.email}`}
-          class="text-primary underline"
+          class="text-primary wrap-anywhere underline"
         >
           {SITE_CONFIG.company.email}
         </a>
@@ -66,7 +66,10 @@ const schema = getCombinedSchema(pageSchema);
       </li>
       <li>
         <b>Sitio Web:</b>
-        <a href={SITE_CONFIG.domain} class="text-primary underline">
+        <a
+          href={SITE_CONFIG.domain}
+          class="text-primary wrap-anywhere underline"
+        >
           {SITE_CONFIG.domain}
         </a>
       </li>
@@ -273,7 +276,7 @@ const schema = getCombinedSchema(pageSchema);
       contactarnos en{' '}
       <a
         href={`mailto:${SITE_CONFIG.company.email}`}
-        class="text-primary underline"
+        class="text-primary wrap-anywhere underline"
       >
         {SITE_CONFIG.company.email}
       </a>
