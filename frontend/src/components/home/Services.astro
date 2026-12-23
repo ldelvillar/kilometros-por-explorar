@@ -45,14 +45,12 @@ const services: Service[] = [
   </p>
 
   <div class="grid gap-6 md:grid-cols-3">
-    {
-      services.map(service => (
-        <InfoCard
-          icon={service.icon}
-          title={service.title}
-          description={service.description}
-        />
-      ))
-    }
+    {services.map(service => (
+      <InfoCard
+        icon={service.icon}
+        title={service.title}
+        description={service.description}
+      />
+    ))}
   </div>
 </section>

@@ -26,9 +26,7 @@ const getAriaCurrent = (href: string) =>
       : 'border-b border-gray-300 bg-white text-gray-800 shadow-md',
   ]}
 >
-  <div
-    class="mx-auto flex items-center justify-between px-3 py-3 md:px-6 lg:px-8"
-  >
+  <div class="mx-auto flex items-center justify-between px-3 py-3 md:px-6 lg:px-8">
     <a href="/" class="flex items-center text-lg font-bold">
       {/* @ts-expect-error */}
       <Image
@@ -48,22 +46,21 @@ const getAriaCurrent = (href: string) =>
       aria-label="Navegación principal"
       class="hidden space-x-8 text-base lg:flex lg:items-center"
     >
-      {
-        links.map(link => (
-          <a
-            href={link.href}
-            aria-current={getAriaCurrent(link.href)}
-            class="hover:text-primary aria-[current=page]:font-bold aria-[current=page]:text-primary"
-          >
-            {link.label}
-          </a>
-        ))
-      }
+      {links.map(link => (
+        <a
+          href={link.href}
+          aria-current={getAriaCurrent(link.href)}
+          class="hover:text-primary aria-[current=page]:font-bold aria-[current=page]:text-primary"
+        >
+          {link.label}
+        </a>
+      ))}
       <a
         href="/contacto"
         class="rounded-xl bg-primary px-4 py-2 font-bold text-white transition duration-300 hover:bg-primary/90"
-        >Planifica tu Viaje</a
       >
+        Planifica tu Viaje
+      </a>
     </nav>
 
     <button
@@ -107,7 +104,8 @@ const getAriaCurrent = (href: string) =>
           <path
             stroke-linecap="round"
             stroke-linejoin="round"
-            d="M6 18L18 6M6 6l12 12"></path>
+            d="M6 18L18 6M6 6l12 12"
+          ></path>
         </svg>
       </button>
     </div>
@@ -115,22 +113,21 @@ const getAriaCurrent = (href: string) =>
       aria-label="Navegación móvil"
       class="flex flex-col items-center space-y-6"
     >
-      {
-        links.map(link => (
-          <a
-            href={link.href}
-            aria-current={getAriaCurrent(link.href)}
-            class="block py-3 text-xl text-gray-800 hover:text-primary aria-[current=page]:font-bold aria-[current=page]:text-primary"
-          >
-            {link.label}
-          </a>
-        ))
-      }
+      {links.map(link => (
+        <a
+          href={link.href}
+          aria-current={getAriaCurrent(link.href)}
+          class="block py-3 text-xl text-gray-800 hover:text-primary aria-[current=page]:font-bold aria-[current=page]:text-primary"
+        >
+          {link.label}
+        </a>
+      ))}
       <a
         href="/contacto"
         class="rounded-xl bg-primary px-6 py-3 text-xl font-bold text-white transition duration-300 hover:bg-primary/90"
-        >Planifica tu Viaje</a
       >
+        Planifica tu Viaje
+      </a>
     </nav>
   </div>
 </header>

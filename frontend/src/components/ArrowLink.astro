@@ -25,11 +25,7 @@ const Tag = variant === 'button' ? 'a' : 'div';
 >
   <slot />
   <div class="relative size-4">
-    <HalfArrow
-      class="absolute inset-0 size-4 transition-opacity duration-300 group-hover:opacity-0"
-    />
-    <Arrow
-      class="absolute inset-0 size-4 opacity-0 transition-all duration-300 group-hover:translate-x-1 group-hover:opacity-100"
-    />
+    <HalfArrow class="absolute inset-0 size-4 transition-opacity duration-300 group-hover:opacity-0" />
+    <Arrow class="absolute inset-0 size-4 opacity-0 transition-all duration-300 group-hover:translate-x-1 group-hover:opacity-100" />
   </div>
 </Tag>
