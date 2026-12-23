@@ -59,7 +59,7 @@ title-only commit.
 - `viajeros` — customer testimonials (`frontend/src/content/customers/`) and the `/viajeros` routes
 - `a11y` — accessibility fixes (labels, focus, contrast, semantics)
 - `images` — assets under `frontend/src/assets/`, `<Image>` usage, format/size optimization
-- `backend` — the rest of the Express service under `backend/`: server setup, CORS, env config
+- `backend` — the Express service under `backend/`: contact-form emails, server setup, CORS, rate limiting, env config
 - `config` — `frontend/astro.config.mjs`, `frontend/tsconfig.json`, `backend/tsconfig.json`, `.prettierrc`, `frontend/vercel.json`
 - `deps` — dependency bumps
 

@@ -21,7 +21,7 @@ RULES:
 - If something is well-designed, say so — don't invent problems.
 - Every criticism states: (1) the problem, (2) why it matters, (3) the real impact on maintenance or on search/user experience, (4) the simplest reasonable fix.
 - Be pragmatic. This is a static marketing/content site run by two people, not an enterprise app. Calibrate severity accordingly and avoid overengineering.
-- `pnpm build` is the only correctness gate (content-schema validation + TS). There is no test runner and no linter beyond Prettier — do not file findings that amount to "add a test suite" unless you can tie it to a concrete, recurring breakage.
+- `pnpm build` is the frontend's correctness gate (content schema, blog house rules, TS) and `pnpm --filter ./backend typecheck` is the backend's; CI runs both plus `pnpm format:check`. There is no test runner and no linter beyond Prettier — do not file findings that amount to "add a test suite" unless you can tie it to a concrete, recurring breakage.
 
 PROJECT SHAPE:
 
@@ -41,17 +41,17 @@ Red flags: constants duplicated instead of imported from `site.ts`, URL construc
 
 ## 2. CONTENT MODEL — `frontend/src/content.config.ts` + `frontend/src/content/`
 
-Scope: collection schema design, required vs optional fields, cross-collection references (`destinations: string[]` on blog entries pointing at destination ids), the `.refine` rules, whether the schema actually encodes the site's invariants.
-Red flags: cross-collection references that aren't validated and can silently dangle, fields that are required but shouldn't be (or vice versa), schema drift between entries, data that lives in frontmatter but should be config (or vice versa), constraints enforced by convention in templates rather than by Zod.
+Scope: collection schema design, required vs optional fields, cross-collection references (`reference('destinations')` on blog entries and testimonials; the `[slug].astro` routes fail the build on an unknown id), the `.refine` rules, whether the schema actually encodes the site's invariants.
+Red flags: fields that are required but shouldn't be (or vice versa), schema drift between entries, data that lives in frontmatter but should be config (or vice versa), constraints enforced by convention in templates rather than by Zod.
 
 ## 3. RENDERING & COMPONENTS
 
-Scope: the `.astro` vs Preact island split, hydration directives (`client:idle` / `client:load`), component boundaries and reuse across `frontend/src/components/`, `getStaticPaths()` work in the dynamic routes, the client-side script in `blog/[slug].astro` that wraps `<img>` in `<figure>`.
+Scope: the `.astro` vs Preact island split, hydration directives (`client:idle` / `client:load`), component boundaries and reuse across `frontend/src/components/`, `getStaticPaths()` work in the dynamic routes, the client-side script in `blog/[slug].astro` that builds the sticky ToC rail.
 Red flags: a Preact island where a static component would do (or an island hydrated more eagerly than needed), duplicated markup that should be a shared component, per-page logic that belongs in the layout, expensive work repeated per page in `getStaticPaths()`.
 
 ## 4. SEO & STRUCTURED DATA
 
-Scope: `frontend/src/config/schemas.ts` builders and the `@graph` composition (`getCombinedSchema` / `getBlogCombinedSchema`), `MetaTags.astro`, canonicals, breadcrumbs, sitemap config, `llms.txt.ts`.
+Scope: `frontend/src/config/schemas.ts` builders and the `@graph` composition (`getCombinedSchema`), `MetaTags.astro`, canonicals, breadcrumbs, sitemap config, `llms.txt.ts`.
 Red flags: schema types or required properties that are wrong or missing per Schema.org, JSON-LD hand-built in a page instead of via a builder, canonical/OG URLs inconsistent with `trailingSlash: 'never'`, structured data that contradicts the visible page content, FAQ markup that doesn't match rendered FAQs.
 This is a content/SEO business — weight findings here accordingly.
 
