@@ -6,15 +6,15 @@
 
 ## Commands
 
-Package manager is **pnpm**, and the repo is a workspace with two packages: `frontend/` (this Astro site) and `backend/` (an Express service backing the chatbot). Every path in this file is relative to the repo root, so the site itself lives under `frontend/`.
+Package manager is **pnpm**, and the repo is a workspace with two packages: `frontend/` (this Astro site) and `backend/` (an Express service backing the contact form). Every path in this file is relative to the repo root, so the site itself lives under `frontend/`.
 
 There is **no test runner and no linter** beyond Prettier. `pnpm build` is the de-facto correctness gate: it fails on Zod content-schema violations, broken `image()` references, and TypeScript errors. Run it before considering a change done. It only covers `frontend/`, though — the backend's gate is `pnpm --filter ./backend typecheck`.
 
 The TypeScript half of that gate is `astro check`, which `build` runs before `astro build` (`pnpm --filter frontend typecheck` runs it on its own). It needs **TypeScript 6.x** — the native 7.x compiler drops the API it relies on — so `frontend` pins `typescript@^6` while `backend` stays on 7 with plain `tsc`. Bumping the frontend to 7 breaks the check, not the build output.
 
 Env vars live in an uncommitted `frontend/.env` — copy `frontend/.env.example` to create it:
-`PUBLIC_CONTACT_FORM_ENDPOINT`, `PUBLIC_CHATBOT_WEBHOOK_ENDPOINT` (both `PUBLIC_`).
-Both are declared in the `env.schema` of `frontend/astro.config.mjs` and read through
+`PUBLIC_CONTACT_FORM_ENDPOINT` (`PUBLIC_`).
+It is declared in the `env.schema` of `frontend/astro.config.mjs` and read through
 `astro:env/client`, **not** `import.meta.env` — so a missing one fails the build
 instead of silently posting to `undefined`. Adding a var means editing that
 schema, `frontend/.env.example` and `frontend/.env` together.
@@ -62,7 +62,7 @@ Every page `<title>` is built by `getPageTitle()` in **`frontend/src/utils/getPa
 
 ### Astro vs Preact components
 
-Reserve Preact `.tsx` islands for genuine interactivity (`Chatbot.tsx`, `CookieBanner.tsx`) and hydrate them with the lightest directive that works (`client:idle`/`client:load`).
+Reserve Preact `.tsx` islands for genuine interactivity (`CookieBanner.tsx` is the only one) and hydrate them with the lightest directive that works (`client:idle`/`client:load`).
 
 Plenty of interactivity here is plain inline `<script>` in an `.astro` file rather than an island — the destination search/filter (`InteractiveDestinations.astro`), the mobile menu (`Header.astro`), the contact form submit, the article ToC rail. Follow that pattern for anything that only needs DOM wiring; don't reach for Preact.
 

@@ -57,10 +57,9 @@ title-only commit.
 - `blog` — blog articles (`frontend/src/content/blog/`) and the `/blog` routes
 - `destinations` — destination entries (`frontend/src/content/destinations/`) and the `/destinos` routes
 - `viajeros` — customer testimonials (`frontend/src/content/customers/`) and the `/viajeros` routes
-- `chatbot` — the assistant end to end: its prompt and context (`backend/src/utils/prompts.ts`, `backend/src/data/context.md`), its route and service (`backend/src/routes/chatbot.ts`, `backend/src/services/chatbot.ts`) and the `Chatbot.tsx` island
 - `a11y` — accessibility fixes (labels, focus, contrast, semantics)
 - `images` — assets under `frontend/src/assets/`, `<Image>` usage, format/size optimization
-- `backend` — the rest of the Express service under `backend/`: server setup, CORS, env config, validators
+- `backend` — the rest of the Express service under `backend/`: server setup, CORS, env config
 - `config` — `frontend/astro.config.mjs`, `frontend/tsconfig.json`, `backend/tsconfig.json`, `.prettierrc`, `frontend/vercel.json`
 - `deps` — dependency bumps
 

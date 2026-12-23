@@ -15,10 +15,6 @@ const createRateLimit = (message: string) =>
     },
   });
 
-export const chatbotRateLimit = createRateLimit(
-  'Has enviado demasiados mensajes seguidos. Vuelve a intentarlo dentro de un rato.'
-);
-
 export const contactRateLimit = createRateLimit(
   'Has enviado demasiadas solicitudes seguidas. Vuelve a intentarlo dentro de un rato.'
 );

@@ -26,10 +26,6 @@ export default defineConfig({
         context: 'client',
         access: 'public',
       }),
-      PUBLIC_CHATBOT_WEBHOOK_ENDPOINT: envField.string({
-        context: 'client',
-        access: 'public',
-      }),
     },
   },
   vite: {

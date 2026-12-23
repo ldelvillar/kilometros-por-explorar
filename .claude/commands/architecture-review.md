@@ -27,7 +27,7 @@ PROJECT SHAPE:
 
 - `frontend/src/content/{blog,destinations,customers}` → Markdown entries, Zod-validated by `frontend/src/content.config.ts`
 - `frontend/src/pages` → static pages + `[slug].astro` dynamic routes via `getStaticPaths()`
-- `frontend/src/components` → `.astro` components; `frontend/src/components/layout/{Chatbot,CookieBanner}.tsx` are the only Preact islands
+- `frontend/src/components` → `.astro` components; `frontend/src/components/layout/CookieBanner.tsx` is the only Preact island
 - `frontend/src/config` → `site.ts` (constants), `schemas.ts` (JSON-LD builders), `faqs.ts`
 - `frontend/src/layouts/Layout.astro` → the single shell; `MetaTags.astro` drives `<head>`
 - Deployed static to Vercel (`frontend/vercel.json`), `trailingSlash: 'never'`

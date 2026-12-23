@@ -8,10 +8,7 @@ const VERCEL_CONFIG = 'vercel.json';
 
 // Endpoints que el navegador llama con fetch: cada uno necesita su origen
 // declarado en connect-src o la petición se bloquea.
-const ENDPOINT_VARS = [
-  'PUBLIC_CONTACT_FORM_ENDPOINT',
-  'PUBLIC_CHATBOT_WEBHOOK_ENDPOINT',
-];
+const ENDPOINT_VARS = ['PUBLIC_CONTACT_FORM_ENDPOINT'];
 
 // Las variables reales del entorno (Vercel) mandan; `.env` cubre el resto
 // en local, igual que hace el backend.

@@ -2,9 +2,9 @@
 import type { ImageMetadata } from 'astro';
 import MetaTags from '@/components/layout/MetaTags.astro';
 import Header from '@/components/layout/Header.astro';
-import Chatbot from '@/components/layout/Chatbot.tsx';
 import CookieBanner from '@/components/layout/CookieBanner.tsx';
 import Footer from '@/components/layout/Footer.astro';
+import WhatsAppButton from '@/components/layout/WhatsAppButton.astro';
 import '@/styles/global.css';
 
 interface Props {
@@ -76,7 +76,7 @@ const {
     <CookieBanner client:idle />
     <Header />
     <slot />
-    <Chatbot client:idle />
+    <WhatsAppButton />
     <Footer />
   </body>
 </html>

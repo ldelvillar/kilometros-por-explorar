@@ -28,10 +28,9 @@ jobs:
   frontend:
     runs-on: ubuntu-latest
     env:
-      # Required by the env.schema in astro.config.mjs. CI never posts to them,
-      # but the csp-endpoints-check build hook needs their origin in vercel.json's connect-src.
+      # Required by the env.schema in astro.config.mjs. CI never posts to it,
+      # but the csp-endpoints-check build hook needs its origin in vercel.json's connect-src.
       PUBLIC_CONTACT_FORM_ENDPOINT: https://kilometros-por-explorar.onrender.com/contact
-      PUBLIC_CHATBOT_WEBHOOK_ENDPOINT: https://kilometros-por-explorar.onrender.com/chatbot
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6

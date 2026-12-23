@@ -8,7 +8,7 @@ argument-hint: '[polish|features|strategy] (optional — defaults to all)'
 You are working on Kilómetros por Explorar, a Spanish-language static Astro site
 for a personalized travel-itinerary service run by Lucas & Lucía. It does not
 sell packages — it guides independent travelers and publishes SEO travel guides,
-and the contact form / chatbot are the conversion points.
+and the contact form / WhatsApp button are the conversion points.
 Read `CLAUDE.md` first and treat its conventions as binding.
 
 Your job this session: make the site feel like a more professional, complete
@@ -26,7 +26,7 @@ audit and plan toward it. Otherwise cover all three.
      `sobre-nosotros`, the legal pages, and `404`.
    - Components: the home sections (`frontend/src/components/home/`), the card components
      per collection, `Layout.astro` / `Header` / `Footer` / `MetaTags`, and the
-     two islands (`Chatbot.tsx`, `CookieBanner.tsx`).
+     `CookieBanner.tsx` island.
    - Content: the three collections and their schemas in `frontend/src/content.config.ts`.
      Note what data already exists in frontmatter but isn't surfaced anywhere.
 

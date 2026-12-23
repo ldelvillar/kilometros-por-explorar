@@ -37,5 +37,4 @@ Si cambia alguna condición, hay que actualizarla en todos estos sitios a la vez
 
 - Términos y condiciones: `frontend/src/pages/terminos-y-condiciones.astro`
 - Preguntas frecuentes de la portada: `frontend/src/config/faqs.ts`
-- Chatbot: `backend/src/data/context.md`
 - Este documento
