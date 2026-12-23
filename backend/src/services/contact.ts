@@ -107,7 +107,7 @@ export const sendContact = async (
   await sendEmail({
     to: payload.email,
     subject: CONFIRMATION_SUBJECT,
-    html: buildConfirmationHtml(payload.name),
+    html: buildConfirmationHtml(payload),
   });
 
   return { success: true };

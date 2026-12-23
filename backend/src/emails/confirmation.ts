@@ -31,7 +31,19 @@ const escapeHtml = (value: string) =>
 export const CONFIRMATION_SUBJECT = 'Confirmación de contacto';
 
 // Acknowledgement sent to the traveller, ported from the old Make.com scenario.
-export const buildConfirmationHtml = (name: string) => {
+export const buildConfirmationHtml = ({
+  name,
+  destination,
+  dates,
+}: {
+  name: string;
+  destination: string;
+  dates?: string;
+}) => {
+  const datesRow = dates
+    ? `<br /><strong>Fechas:</strong> ${escapeHtml(dates)}`
+    : '';
+
   const socialCells = SOCIAL_LINKS.map(
     ({ alt, href, icon }) => `
                 <td style="padding: 0 8px">
@@ -66,6 +78,14 @@ export const buildConfirmationHtml = (name: string) => {
                   nuestro sitio web. Hemos recibido correctamente tu mensaje y
                   nuestro equipo te responderá lo antes posible.
                 </p>
+                <p>Estos son los datos de tu consulta:</p>
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: 0 0 20px 0; background: #f8fafc; border-radius: 6px">
+                  <tr>
+                    <td style="padding: 15px 20px; font-size: 15px; line-height: 1.6">
+                      <strong>Destino:</strong> ${escapeHtml(destination)}${datesRow}
+                    </td>
+                  </tr>
+                </table>
                 <p>
                   Mientras tanto, puedes visitar nuestra web para conocer más
                   sobre tu destino ideal:
