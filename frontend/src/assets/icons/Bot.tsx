@@ -1,4 +1,6 @@
-export default function Bot(props: preact.JSX.SVGAttributes<SVGSVGElement>) {
+import type { SVGAttributes } from 'preact';
+
+export default function Bot(props: SVGAttributes<SVGSVGElement>) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"

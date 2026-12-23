@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'preact/hooks';
 import { Fragment } from 'preact';
-import type { JSX } from 'preact';
+import type { TargetedEvent, TargetedKeyboardEvent } from 'preact';
 import Bot from '@/assets/icons/Bot.tsx';
 import Cross from '@/assets/icons/Cross.tsx';
 import Reset from '@/assets/icons/Reset.tsx';
@@ -166,12 +166,12 @@ export default function Chatbot() {
     return await response.json();
   };
 
-  const handleSubmit = (e: JSX.TargetedEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: TargetedEvent<HTMLFormElement>) => {
     e.preventDefault();
     sendMessage(inputValue);
   };
 
-  const handleKeyDown = (e: JSX.TargetedKeyboardEvent<HTMLTextAreaElement>) => {
+  const handleKeyDown = (e: TargetedKeyboardEvent<HTMLTextAreaElement>) => {
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault();
       sendMessage(inputValue);
