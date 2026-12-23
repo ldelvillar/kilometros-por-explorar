@@ -41,7 +41,7 @@ export const sendMessage = async (message: unknown): Promise<ChatbotResult> => {
       ],
     });
 
-    const content = result.choices[0]?.message.content;
+    const content = result.choices[0]?.message?.content;
     if (typeof content !== 'string') {
       console.error('Respuesta inesperada de Mistral:', content);
       return {
