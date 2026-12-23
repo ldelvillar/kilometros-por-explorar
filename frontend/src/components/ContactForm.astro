@@ -8,8 +8,9 @@ interface InputsData {
   placeholder: string;
   autocomplete: string;
   pattern?: string;
-  title?: string;
+  title: string;
   required: boolean;
+  fullWidth?: boolean;
 }
 
 const INPUTS: InputsData[] = [
@@ -19,15 +20,9 @@ const INPUTS: InputsData[] = [
     id: 'name',
     placeholder: 'Introduce tu nombre',
     autocomplete: 'given-name',
+    title: 'Escribe tu nombre',
     required: true,
-  },
-  {
-    question: 'Apellido',
-    type: 'text',
-    id: 'surname',
-    placeholder: 'Introduce tu apellido',
-    autocomplete: 'family-name',
-    required: false,
+    fullWidth: true,
   },
   {
     question: 'Email*',
@@ -35,6 +30,7 @@ const INPUTS: InputsData[] = [
     id: 'email',
     placeholder: 'Introduce tu email',
     autocomplete: 'email',
+    title: 'Escribe tu email. Ej.: nombre@correo.es',
     required: true,
   },
   {
@@ -48,18 +44,33 @@ const INPUTS: InputsData[] = [
       '9 dígitos, con prefijo internacional opcional. Ej.: +34 604 11 26 28',
     required: false,
   },
+  {
+    question: 'Destino*',
+    type: 'text',
+    id: 'destination',
+    placeholder: 'Japón, o aún no lo sé',
+    autocomplete: 'off',
+    title: 'Escribe un destino, o que aún no lo sabes',
+    required: true,
+  },
+  {
+    question: 'Fechas',
+    type: 'text',
+    id: 'dates',
+    placeholder: 'Mayo, unos 10 días',
+    autocomplete: 'off',
+    title: 'Opcional. Mes o fechas aproximadas y cuántos días',
+    required: false,
+  },
 ];
 
 const { company } = SITE_CONFIG;
 ---
 
 <form class="space-y-6" autocomplete="on" data-contact-form>
-  <p class="text-sm text-gray-600">
-    Los campos marcados con * son obligatorios.
-  </p>
   <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
     {INPUTS.map(input => (
-      <div class="text-gray-900">
+      <div class:list={['text-gray-900', { 'col-span-full': input.fullWidth }]}>
         <label for={input.id} class="mb-2 block text-xl font-bold text-primary">
           {input.question}
         </label>
@@ -79,17 +90,21 @@ const { company } = SITE_CONFIG;
     ))}
     <div class="col-span-full text-gray-900">
       <label for="message" class="mb-2 block text-xl font-bold text-primary">
-        Tu mensaje*
+        Tu mensaje
       </label>
       <textarea
         id="message"
         name="message"
-        placeholder="Cuéntanos más sobre tu viaje ideal..."
+        title="Opcional. Cuéntanos lo que quieras sobre tu viaje"
+        placeholder="Cuéntanos quiénes viajáis, qué os gusta y vuestro presupuesto si lo tenéis claro..."
         class="field-sizing-content min-h-32 w-full border-b border-gray-300 pt-4 pb-2 placeholder:font-semibold focus:border-primary focus:shadow-[0_1px_0_0_var(--color-primary)] focus:outline-none"
-        required
       ></textarea>
     </div>
   </div>
+
+  <p class="text-sm text-gray-600">
+    Los campos marcados con * son obligatorios.
+  </p>
 
   <!-- Honeypot: invisible para una persona, los bots lo rellenan.
        El nombre del campo queda fuera de los esquemas de autocompletado
@@ -109,6 +124,7 @@ const { company } = SITE_CONFIG;
     <input
       id="privacy"
       name="privacy"
+      title="Acepta la política de privacidad para enviar tu consulta"
       type="checkbox"
       class="size-4 shrink-0 accent-primary"
       required
@@ -180,7 +196,7 @@ const { company } = SITE_CONFIG;
 
   const CONTACT_ENDPOINT = PUBLIC_CONTACT_FORM_ENDPOINT;
 
-  // Rellenar nombre, email, mensaje y aceptar la política lleva mucho más de
+  // Rellenar nombre, email, destino y aceptar la política lleva mucho más de
   // esto; por debajo del umbral el envío es automatizado.
   const MIN_FILL_MS = 2000;
 

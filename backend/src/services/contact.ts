@@ -5,10 +5,11 @@ export type ContactResult =
 
 export interface ContactPayload {
   name: string;
-  surname?: string;
   email: string;
   phone?: string;
-  message: string;
+  destination: string;
+  dates?: string;
+  message?: string;
   privacy?: string;
 }
 

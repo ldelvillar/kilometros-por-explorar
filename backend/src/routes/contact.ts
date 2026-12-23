@@ -6,20 +6,22 @@ export const contactRouter = Router();
 
 contactRouter.post('/', contactRateLimit, async (req, res) => {
   try {
-    const { name, surname, email, phone, message, privacy } = req.body;
+    const { name, email, phone, destination, dates, message, privacy } =
+      req.body;
 
-    if (!name || !email || !message) {
+    if (!name || !email || !destination) {
       return res.status(400).json({
         success: false,
-        error: 'Nombre, email y mensaje son requeridos',
+        error: 'Nombre, email y destino son requeridos',
       });
     }
 
     const result = await sendContact({
       name,
-      surname,
       email,
       phone,
+      destination,
+      dates,
       message,
       privacy,
     });
